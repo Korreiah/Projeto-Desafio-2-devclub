@@ -1,0 +1,203 @@
+* {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+header {
+    font-weight: 600;
+    font-size: 24px;
+    margin-top: 44px;
+    margin-left: 76px;
+}
+
+.top-text {
+    margin-right: 23px;
+    color: #989D9C;
+    cursor: pointer;
+}
+
+.button-login {
+    background-color: #665AE1;
+    font-size: 24px;
+    font-weight: 600;
+    color: #FFFFFF;
+    border-radius: 50px;
+    border: none;
+    width: 130px;
+    height: 41px;
+    cursor: pointer;
+}
+
+.isolate-img {
+    display: flex;
+    align-items: flex-start;
+    /* Alinha o topo da imagem com o topo do texto */
+    padding-left: 125px;
+    margin-top: 217px;
+
+}
+
+.image-dog {
+    /* Removidas as margens antigas que quebravam o layout */
+    max-width: 65%;
+    /* Garante que a imagem não ocupe a tela inteira */
+    height: auto;
+    width: auto;
+
+
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    /* H1 em cima de H2, H2 em cima de P, P em cima do Botão */
+    margin-left: 30px;
+    /* Espaço entre a imagem e os textos */
+    margin-top: 10px
+}
+
+h1 {
+    display: block;
+    color: #515151;
+    font-weight: 900;
+    font-size: 100px;
+    margin-bottom: 5px;
+    margin-left: 86px;
+
+
+
+}
+
+h2 {
+
+    color: #515151;
+    font-weight: 500;
+    font-size: 58px;
+    margin-left: 86px;
+    margin-bottom: 32px;
+
+
+}
+
+p {
+    display: block;
+    color: #848484;
+    font-weight: 400;
+    font-size: 24px;
+    margin-left: 86px;
+    text-align: justify;
+    max-width: 515px;
+    max-height: 87px;
+    margin-bottom: 40px;
+
+
+}
+
+.button-explore {
+    background: #ADFF00;
+    font-size: 28px;
+    color: black;
+    font-weight: 700;
+    margin-left: 86px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.40);
+    border-radius: 50px;
+    border: none;
+    height: 64px;
+    width: 239px;
+
+
+}
+
+@media screen and (max-width: 768px) {
+
+    main {
+         display: flex;
+        flex-direction: column;
+        align-items: center !important;    
+        justify-content: center;
+        padding: 0 20px !important; /* Mantém apenas um recuo igual nas duas laterais */
+        margin: 149px 0 0 0; /* Zera qualquer margin-left (como os 125px do desktop) */
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .top-text {
+        display: none;
+        /* Mantém oculto  */
+    }
+
+    .button-login {
+        display: none;
+        /*  ocultou o botao */
+    }
+
+    .image-dog {
+        width: 100%;            /* Faz a imagem ocupar a largura disponível */
+        max-width: 320px;       /* Ajusta o tamanho grande do cachorro no topo */
+        height: auto;
+        margin: 0 0 25px 0;
+        margin-bottom: 25px;    /* Cria espaço exato entre o cachorro e o H1 */
+
+    }
+
+    .conteudo {
+         display: flex;
+        flex-direction: column;
+        align-items: center;    
+        text-align: center;     
+        margin: 0; /* Zera o margin-left de 60px do desktop que causava o erro */
+        padding: 0;
+        width: 100%;       
+        
+    }
+     h1, h2 {
+        text-align: center;
+        width: 100%;
+        margin-left: 0;  /* Zera margens esquerdas herdadas */
+        margin-right: 0; /* Zera margens direitas herdadas */
+     }
+
+    h1 {
+        font-size: 50px;
+        /* Tamanho ideal para não quebrar linha errado no celular */
+        text-align: center;
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    h2 {
+
+        font-size: 30px;
+        text-align: center;
+        width: 100%;
+        margin-bottom: 15px;
+
+    }
+
+    p {
+        display: none;
+    }
+
+    .button-explore {
+        display: block;
+        width: 100%;
+        max-width: 320px;
+        font-size: 28px;
+        color: black;
+        font-weight: 700;
+        margin-left: 86px;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.40);
+        border-radius: 50px;
+        border: none;
+        height: 64px;
+        width: 239px;
+        margin: auto
+
+
+    }
+
+
+}
